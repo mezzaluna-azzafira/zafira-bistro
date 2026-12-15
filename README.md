@@ -2,7 +2,7 @@
 
 Website kuliner modern dan interaktif untuk **Zafira Bistro, Cellar & Artisanal Bakery**. Dirancang dengan pendekatan *editorial scrapbook aesthetic* yang memadukan pengalaman *fine dining*, *live acoustic lounge*, dan *artisanal bakery* dalam satu platform yang responsif dan siap digunakan untuk operasional bisnis nyata.
 
-🔗 **Live Preview:** [https://USERNAME_KAMU.github.io/zafira-bistro/](https://USERNAME_KAMU.github.io/zafira-bistro/) *(ganti dengan link GitHub Pages kamu)*
+🔗 **Live Preview:** [https://github.com/mezzaluna-azzafira/zafira-bistro.git]
 
 ---
 
